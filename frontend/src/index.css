@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-synchro-bg: #051424;
+  --color-synchro-subtle: #010f1f;
+  --color-synchro-container: #0d1c2d;
+  --color-synchro-card: #132437;
+  --color-synchro-elevated: #1a2e44;
+  --color-synchro-border: #1f3854;
+  --color-synchro-border-light: #2c4b70;
+  --color-synchro-cyan: #00f0ff;
+  --color-synchro-cyan-dim: #0284c7;
+  --color-synchro-emerald: #10b981;
+  --color-synchro-amber: #f59e0b;
+  --color-synchro-rose: #ef4444;
+  --color-synchro-text-main: #f1f5f9;
+  --color-synchro-text-muted: #94a3b8;
+  --color-synchro-text-dim: #64748b;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-synchro-bg);
+  color: var(--color-synchro-text-main);
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* High-contrast accessible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--color-synchro-cyan);
+  outline-offset: 2px;
+}
+
+/* Technical Monospace Elements */
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Custom discreet scrollbars for command telemetry */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-synchro-subtle);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-synchro-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-synchro-border-light);
+}
