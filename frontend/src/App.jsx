@@ -63,7 +63,11 @@ export default function App() {
       const elapsed = Math.round(performance.now() - start);
       setLatencyMs(elapsed);
       setNodeTelemetry(data);
-      setNodeStatus(data.status === 'HEALTHY' ? 'nominal' : 'degraded');
+      const serviceValues = data?.services ? Object.values(data.services) : [];
+      const isNominal =
+        serviceValues.length > 0 &&
+        serviceValues.every((svc) => svc?.status === 'HEALTHY');
+      setNodeStatus(isNominal ? 'nominal' : 'degraded');
     } catch (err) {
       setLatencyMs(null);
       setNodeStatus('offline');
