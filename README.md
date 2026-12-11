@@ -1,4 +1,4 @@
-# SynchroGov — Autonomous Civic Reliability Platform
+# SynchroGovt. — Autonomous Civic Reliability Platform
 > **Hackathon Operations Center & Tamper-Evident Civic Workflow System**  
 > *Zero Cloud Subscriptions (₹0 Budget) // Air-Gapped Local Stack // Deterministic SLA Engine // Cryptographic Audit Ledger*
 
@@ -6,7 +6,7 @@
 
 ## 1. System Overview
 
-SynchroGov is an autonomous civic reliability platform designed to eliminate statutory SLA breaches across mission-critical citizen service workflows (e.g. Income Certificates, Senior Citizen Pensions, Trade Licences, Land Mutations).
+SynchroGovt. is an autonomous civic reliability platform designed to eliminate statutory SLA breaches across mission-critical citizen service workflows (e.g. Income Certificates, Senior Citizen Pensions, Trade Licences, Land Mutations).
 
 Built on a **₹0 cloud budget**, SynchroGov runs completely on a local stack:
 - **Frontend**: React 19 + Craco + Tailwind CSS (SynchroGov Command dark-first design system)
